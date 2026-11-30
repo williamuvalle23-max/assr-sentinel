@@ -1,0 +1,15 @@
+{
+    "paths": {
+        "inventory": "data/inventory.json",
+        "scenarios": "data/scenarios.json",
+        "ssh_logs": ["data/ssh_logs.txt"],
+        "alerts": "out/alerts.json",
+        "incidents": "out/incidents.json",
+        "reports_dir": "out"
+    },
+    "detection": {
+        "R1": {"failures": 5, "window_minutes": 10},
+        "R2": {"failures": 5, "window_minutes": 10}
+    },
+    "log_year": 2026
+}
