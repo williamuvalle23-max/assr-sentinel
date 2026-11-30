@@ -1,0 +1,2 @@
+Ce dossier reçoit les fichiers créés par le programme (rapports et sauvegardes).
+Il est vide au départ : videz-le avant une démonstration pour repartir de zéro.
