@@ -1,0 +1,14 @@
+[
+    {"date": "2026-11-23T10:00:00", "machine_id": "srv-web-01", "port": 80, "status": "UP"},
+    {"date": "2026-11-23T10:00:05", "machine_id": "srv-web-01", "port": 443, "status": "UP"},
+    {"date": "2026-11-23T10:00:10", "machine_id": "srv-web-01", "port": 22, "status": "UP"},
+    {"date": "2026-11-23T10:00:15", "machine_id": "srv-db-01", "port": 5432, "status": "DOWN"},
+    {"date": "2026-11-23T10:00:20", "machine_id": "srv-db-01", "port": 22, "status": "UP"},
+    {"date": "2026-11-23T10:00:25", "machine_id": "srv-mail-01", "port": 25, "status": "ERROR"},
+    {"date": "2026-11-23T10:00:30", "machine_id": "srv-test-01", "port": 8080, "status": "UP"},
+    {"date": "2026-11-23T10:00:35", "machine_id": "srv-test-01", "port": 22, "status": "UP"},
+    {"date": "2026-11-23T10:00:40", "machine_id": "pc-admin-01", "port": 3389, "status": "UP"},
+    {"date": "2026-11-23T10:00:45", "machine_id": "srv-fantome", "port": 80, "status": "UP"},
+    {"date": "2026-11-23T10:00:50", "machine_id": "srv-web-01", "port": 8443, "status": "UP"},
+    {"date": "2026-11-23T10:00:55", "machine_id": "srv-db-01", "port": 22, "status": "MAYBE"}
+]
