@@ -1,0 +1,21 @@
+========== RÉSUMÉ ASSR SENTINEL ==========
+Services indisponibles :
+  7 UP, 1 DOWN, 1 ERROR -> 77.8 % disponibles
+  - srv-db-01 PostgreSQL (port 5432) : DOWN
+  - srv-mail-01 SMTP (port 25) : ERROR
+IP suspectes (top 3 des échecs) :
+  - 203.0.113.99 : 5 échec(s)
+  - 203.0.113.20 : 5 échec(s)
+  - 198.51.100.77 : 5 échec(s)
+  lignes de logs non reconnues : 4
+Incidents ouverts : 1 sur 1
+  - INC-0001 [IN_PROGRESS] 203.0.113.20 (HIGH)
+Anomalies de l'inventaire : 4
+  - machine n°6 (srv-bad-ip) : adresse IP invalide : 192.0.2.999
+  - machine n°7 (srv-web-01) : identifiant en double : srv-web-01
+  - machine n°8 (srv-bad-port) : port invalide (doit être entre 1 et 65535) : 70000
+  - machine n°9 (srv-incomplet) : champ manquant : environment
+Scénarios rejetés : 3
+  - scénario n°10 : machine inconnue : srv-fantome
+  - scénario n°11 : service inconnu : port 8443 sur srv-web-01
+  - scénario n°12 : statut inconnu : MAYBE
