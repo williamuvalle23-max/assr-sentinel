@@ -1,0 +1,10 @@
+date;machine_id;machine_name;ipv4;service;port;status
+2026-11-23T10:00:00;srv-web-01;Serveur Web;192.0.2.10;HTTP;80;UP
+2026-11-23T10:00:05;srv-web-01;Serveur Web;192.0.2.10;HTTPS;443;UP
+2026-11-23T10:00:10;srv-web-01;Serveur Web;192.0.2.10;SSH;22;UP
+2026-11-23T10:00:15;srv-db-01;Serveur Base de donnees;192.0.2.20;PostgreSQL;5432;DOWN
+2026-11-23T10:00:20;srv-db-01;Serveur Base de donnees;192.0.2.20;SSH;22;UP
+2026-11-23T10:00:25;srv-mail-01;Serveur Messagerie;192.0.2.30;SMTP;25;ERROR
+2026-11-23T10:00:30;srv-test-01;Serveur de recette;198.51.100.10;HTTP;8080;UP
+2026-11-23T10:00:35;srv-test-01;Serveur de recette;198.51.100.10;SSH;22;UP
+2026-11-23T10:00:40;pc-admin-01;Poste administrateur;198.51.100.50;RDP;3389;UP
