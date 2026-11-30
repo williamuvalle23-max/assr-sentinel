@@ -1,0 +1,58 @@
+{
+  "summary": {
+    "alerts": 3,
+    "incidents": 1,
+    "open_incidents": 1
+  },
+  "alerts": [
+    {
+      "dedupe_key": "R1|203.0.113.20|2026-11-23 10:02:00",
+      "rule": "R1",
+      "date": "2026-11-23 10:06:45",
+      "ip": "203.0.113.20",
+      "severity": "HIGH",
+      "description": "5 échecs de connexion depuis 203.0.113.20 en moins de 10 minutes",
+      "id": "AL-0001"
+    },
+    {
+      "dedupe_key": "R1|198.51.100.77|2026-11-23 11:00:00",
+      "rule": "R1",
+      "date": "2026-11-23 11:04:00",
+      "ip": "198.51.100.77",
+      "severity": "HIGH",
+      "description": "5 échecs de connexion depuis 198.51.100.77 en moins de 10 minutes",
+      "id": "AL-0002"
+    },
+    {
+      "dedupe_key": "R2|198.51.100.77|alice|2026-11-23 11:05:00",
+      "rule": "R2",
+      "date": "2026-11-23 11:05:00",
+      "ip": "198.51.100.77",
+      "severity": "CRITICAL",
+      "description": "Connexion réussie du compte alice depuis 198.51.100.77 après 5 échecs",
+      "id": "AL-0003"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "INC-0001",
+      "alert_id": "AL-0001",
+      "date_created": "2026-11-30 11:09:35",
+      "date_updated": "2026-11-30 11:09:35",
+      "status": "IN_PROGRESS",
+      "ip": "203.0.113.20",
+      "severity": "HIGH",
+      "description": "5 échecs de connexion depuis 203.0.113.20 en moins de 10 minutes",
+      "history": [
+        {
+          "date": "2026-11-30 11:09:35",
+          "status": "OPEN"
+        },
+        {
+          "date": "2026-11-30 11:09:35",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    }
+  ]
+}
